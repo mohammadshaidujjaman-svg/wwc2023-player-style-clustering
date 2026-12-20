@@ -1,0 +1,65 @@
+match_id,match_date,kick_off,competition_stage,home_team,away_team,home_score,away_score,stadium,referee
+3893834,2023-08-03,10:00:00.000,Group Stage,Morocco Women's,Colombia Women's,1,0,HBF Park,Maria Sole Ferrieri Caputi
+3893808,2023-07-27,01:00:00.000,Group Stage,United States Women's,Netherlands Women's,1,1,Wellington Regional Stadium,Yoshimi Yamashita
+3893818,2023-07-30,09:30:00.000,Group Stage,Germany Women's,Colombia Women's,1,2,Allianz Stadium (Sydney),Melissa Paola Borjas Pastrana
+3893795,2023-07-22,12:00:00.000,Group Stage,Denmark Women's,China PR Women's,1,0,HBF Park,Marie-Soleil Beaudoin
+3893825,2023-08-01,11:00:00.000,Group Stage,Haiti Women's,Denmark Women's,0,2,HBF Park,Hyeon-Jeong Oh
+3893798,2023-07-23,10:00:00.000,Group Stage,France Women's,Jamaica Women's,0,0,Allianz Stadium (Sydney),María Belén Carvajal Peña
+3893832,2023-08-02,10:00:00.000,Group Stage,Jamaica Women's,Brazil Women's,0,0,AAMI Park,Esther Staubli
+3893829,2023-08-02,10:00:00.000,Group Stage,Panama Women's,France Women's,3,6,Allianz Stadium (Sydney),Laura Fortunato
+3893805,2023-07-26,05:00:00.000,Group Stage,Japan Women's,Costa Rica Women's,2,0,Forsyth Barr,Maria Sole Ferrieri Caputi
+3901734,2023-08-05,08:00:00.000,Round of 16,Japan Women's,Norway Women's,3,1,Wellington Regional Stadium,Edina Alves Batista
+3893802,2023-07-25,02:00:00.000,Group Stage,Colombia Women's,Korea Republic Women's,2,0,Allianz Stadium (Sydney),Rebecca Welch
+3893799,2023-07-24,08:30:00.000,Group Stage,Germany Women's,Morocco Women's,6,0,AAMI Park,Tori Penso
+3893824,2023-07-31,10:00:00.000,Group Stage,Republic of Ireland Women's,Nigeria Women's,0,0,Victoria Park,Katia Itzel García
+3893827,2023-08-01,07:00:00.000,Group Stage,Vietnam Women's,Netherlands Women's,0,7,Forsyth Barr,Ivana Martinčić
+3893819,2023-07-30,04:30:00.000,Group Stage,Korea Republic Women's,Morocco Women's,0,1,Coopers Stadium,Edina Alves Batista
+3893815,2023-07-29,10:00:00.000,Group Stage,France Women's,Brazil Women's,2,1,Victoria Park,Katherine Margaret Jacewicz
+3893800,2023-07-24,06:00:00.000,Group Stage,Italy Women's,Argentina Women's,1,0,Eden Park,Melissa Paola Borjas Pastrana
+3893816,2023-07-29,12:30:00.000,Group Stage,Panama Women's,Jamaica Women's,0,1,HBF Park,Kateryna Monzul
+3893830,2023-08-02,07:00:00.000,Group Stage,Argentina Women's,Sweden Women's,0,2,FMG Stadium Waikato,Salima Mukansanga
+3893833,2023-08-03,10:00:00.000,Group Stage,Korea Republic Women's,Germany Women's,1,1,Victoria Park,Anna-Marie Keighley
+3901833,2023-08-08,11:00:00.000,Round of 16,France Women's,Morocco Women's,4,0,Coopers Stadium,Tori Penso
+3901736,2023-08-07,10:30:00.000,Round of 16,Australia Women's,Denmark Women's,2,0,Accor Stadium,Rebecca Welch
+3902968,2023-08-12,07:00:00.000,Quarter-finals,Australia Women's,France Women's,0,0,Victoria Park,María Belén Carvajal Peña
+3893793,2023-07-22,07:00:00.000,Group Stage,Zambia W,Japan Women's,0,5,FMG Stadium Waikato,Tess Olofsson
+3893826,2023-08-01,07:00:00.000,Group Stage,Portugal Women's,United States Women's,0,0,Eden Park,Rebecca Welch
+3893823,2023-07-31,07:00:00.000,Group Stage,Costa Rica Women's,Zambia W,1,3,FMG Stadium Waikato,Bouchra Karboubi
+3893813,2023-07-28,11:00:00.000,Group Stage,China PR Women's,Haiti Women's,1,0,Coopers Stadium,Marta Huerta de Aza
+3893790,2023-07-21,02:30:00.000,Group Stage,Nigeria Women's,Canada Women's,0,0,AAMI Park,Lina Lehtovaara
+3893796,2023-07-23,05:00:00.000,Group Stage,Sweden Women's,South Africa Women's,2,1,Wellington Regional Stadium,Katja Koroleva
+3893831,2023-08-02,07:00:00.000,Group Stage,South Africa Women's,Italy Women's,3,2,Wellington Regional Stadium,María Belén Carvajal Peña
+3906390,2023-08-20,13:00:00.000,Final,Spain Women's,England Women's,1,0,Accor Stadium,Tori Penso
+3893804,2023-07-25,08:00:00.000,Group Stage,Switzerland Women's,Norway Women's,0,0,FMG Stadium Waikato,Stéphanie Frappart
+3893791,2023-07-21,07:30:00.000,Group Stage,Spain Women's,Costa Rica Women's,3,0,Wellington Regional Stadium,Casey Reibelt
+3901733,2023-08-05,05:00:00.000,Round of 16,Switzerland Women's,Spain Women's,1,5,Eden Park,Cheryl Foster
+3893810,2023-07-27,07:30:00.000,Group Stage,Portugal Women's,Vietnam Women's,2,0,FMG Stadium Waikato,Salima Mukansanga
+3893787,2023-07-20,10:00:00.000,Group Stage,New Zealand Women's,Norway Women's,1,0,Eden Park,Yoshimi Yamashita
+3893820,2023-07-30,07:00:00.000,Group Stage,Norway Women's,Philippines Women's,6,0,Eden Park,Marie-Soleil Beaudoin
+3893817,2023-07-30,10:00:00.000,Group Stage,Switzerland Women's,New Zealand Women's,0,0,Forsyth Barr,Tori Penso
+3904629,2023-08-16,13:00:00.000,Semi-finals,Australia Women's,England Women's,1,3,Accor Stadium,Tori Penso
+3906389,2023-08-19,11:00:00.000,3rd Place Final,Sweden Women's,Australia Women's,2,0,Victoria Park,Cheryl Foster
+3893821,2023-07-31,13:00:00.000,Group Stage,Canada Women's,Australia Women's,0,4,AAMI Park,Stéphanie Frappart
+3904628,2023-08-15,08:00:00.000,Semi-finals,Spain Women's,Sweden Women's,2,1,Eden Park,Edina Alves Batista
+3893806,2023-07-26,07:30:00.000,Group Stage,Spain Women's,Zambia W,5,0,Eden Park,Hyeon-Jeong Oh
+3893801,2023-07-24,11:00:00.000,Group Stage,Brazil Women's,Panama Women's,4,0,Coopers Stadium,Cheryl Foster
+3893797,2023-07-23,07:30:00.000,Group Stage,Netherlands Women's,Portugal Women's,1,0,Forsyth Barr,
+3893822,2023-07-31,07:00:00.000,Group Stage,Japan Women's,Spain Women's,4,0,Wellington Regional Stadium,Katja Koroleva
+3893814,2023-07-29,07:30:00.000,Group Stage,Sweden Women's,Italy Women's,5,0,Wellington Regional Stadium,Cheryl Foster
+3901832,2023-08-08,08:00:00.000,Round of 16,Colombia Women's,Jamaica Women's,1,0,AAMI Park,Katherine Margaret Jacewicz
+3902967,2023-08-12,10:30:00.000,Quarter-finals,England Women's,Colombia Women's,2,1,Accor Stadium,Katja Koroleva
+3901797,2023-08-06,09:00:00.000,Round of 16,Sweden Women's,United States Women's,0,0,AAMI Park,Stéphanie Frappart
+3901796,2023-08-06,02:00:00.000,Round of 16,Netherlands Women's,South Africa Women's,2,0,Allianz Stadium (Sydney),Yoshimi Yamashita
+3902240,2023-08-11,01:00:00.000,Quarter-finals,Spain Women's,Netherlands Women's,2,1,Wellington Regional Stadium,Stéphanie Frappart
+3902239,2023-08-11,07:30:00.000,Quarter-finals,Japan Women's,Sweden Women's,1,2,Eden Park,Esther Staubli
+3901735,2023-08-07,07:30:00.000,Round of 16,England Women's,Nigeria Women's,0,0,Suncorp Stadium,Melissa Paola Borjas Pastrana
+3893811,2023-07-28,08:30:00.000,Group Stage,England Women's,Denmark Women's,1,0,Allianz Stadium (Sydney),Tess Olofsson
+3893812,2023-07-28,00:00:00.000,Group Stage,Argentina Women's,South Africa Women's,2,2,Forsyth Barr,Anna-Marie Keighley
+3893809,2023-07-27,13:00:00.000,Group Stage,Australia Women's,Nigeria Women's,2,3,Victoria Park,Esther Staubli
+3893807,2023-07-26,12:00:00.000,Group Stage,Canada Women's,Republic of Ireland Women's,2,1,HBF Park,Laura Fortunato
+3893788,2023-07-20,13:00:00.000,Group Stage,Australia Women's,Republic of Ireland Women's,1,0,Accor Stadium,Edina Alves Batista
+3893789,2023-07-21,05:00:00.000,Group Stage,Philippines Women's,Switzerland Women's,0,2,Forsyth Barr,Vincentia Enyonam Amedome
+3893794,2023-07-22,09:30:00.000,Group Stage,England Women's,Haiti Women's,1,0,Victoria Park,Emikar Caldera Barrera
+3893792,2023-07-22,01:00:00.000,Group Stage,United States Women's,Vietnam Women's,3,0,Eden Park,Bouchra Karboubi
+3893828,2023-08-01,11:00:00.000,Group Stage,China PR Women's,England Women's,1,6,Coopers Stadium,Casey Reibelt
+3893803,2023-07-25,08:30:00.000,Group Stage,New Zealand Women's,Philippines Women's,0,1,Wellington Regional Stadium,Katia Itzel García
